@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="U   8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Styling Demons
+        tration</title>
+    <style>
+        /* Element Selectors */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            font-family: 'Georgia', serif;
+            text-align: center;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        
+        h2 {
+            color: #2980b9;
+            font-family: 'Arial', sans-serif;
+            font-style: italic;
+        }
+        
+        p {
+            margin-bottom: 15px;
+        }
+        
+        /* Class Selectors */
+        .highlight {
+            background-color: #fffacd;
+            padding: 5px;
+            border-left: 3px solid #f1c40f;
+        }
+        
+        .important {
+            color: #e74c3c;
+            font-weight: bold;
+        }
+        
+        .fancy-text {
+            font-family: 'Brush Script MT', cursive;
+            font-size: 1.2em;
+            color: #9b59b6;
+        }
+        
+        /* ID Selectors */
+        #special-paragraph {
+            font-size: 1.1em;
+            line-height: 1.8;
+            background-color: #eaf7fd;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        
+        /* Attribute Selector */
+        a[target="_blank"] {
+            color: #27ae60;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        /* Pseudo-class Selectors */
+        a:hover {
+            color: #e74c3c;
+            text-decoration: underline;
+        }
+        
+        li:nth-child(odd) {
+            background-color: #f2f2f2;
+        }
+        
+        /* Pseudo-element Selector */
+        p::first-letter {
+            font-size: 1.5em;
+            color: #3498db;
+            font-weight: bold;
+        }
+        
+        /* Grouping Selectors */
+        h3, h4, h5 {
+            color: #16a085;
+            font-family: 'Verdana', sans-serif;
+        }
+        
+        /* Descendant Selector */
+        div.container p {
+            font-style: italic;
+            color: #7f8c8d;
+        }
+        
+        /* Child Selector */
+        ul > li {
+            border-left: 2px solid #3498db;
+            padding-left: 10px;
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Styling Demonstration</h1>
+    
+    <h2>Element Selector Examples</h2>
+    <p>This paragraph is styled using the element selector for &lt;p&gt; tags.</p>
+    
+    <h2>Class Selector Examples</h2>
+    <p class="highlight">This paragraph uses the 'highlight' class.</p>
+    <p>This is normal text with <span class="important">important</span> content inside.</p>
+    <p class="fancy-text">This text uses the 'fancy-text' class for a completely different look.</p>
+    
+    <h2>ID Selector Example</h2>
+    <p id="special-paragraph">This paragraph has a unique ID and gets special styling that overrides other styles.</p>
+    
+    <h2>Link Styling</h2>
+    <p>Regular link: <a href="#">Click me</a></p>
+    <p>External link (using attribute selector): <a href="#" target="_blank">Open in new tab</a></p>
+    
+    <h2>List Styling</h2>
+    <ul>
+        <li>First item (odd)</li>
+        <li>Second item (even)</li>
+        <li>Third item (odd)</li>
+        <li>Fourth item (even)</li>
+    </ul>
+    
+    <h2>Grouping Selectors</h2>
+    <h3>Heading 3</h3>
+    <h4>Heading 4</h4>
+    <h5>Heading 5</h5>
+    
+    <h2>Descendant and Child Selectors</h2>
+    <div class="container">
+        <p>This paragraph is inside a div with class "container" and gets special styling.</p>
+        <ul>
+            <li>List item with child selector styling</li>
+            <li>Another styled list item</li>
+        </ul>
+    </div>
+    
+    <h2>Pseudo-element Example</h2>
+    <p>Notice how the first letter of this paragraph is styled differently using the ::first-letter pseudo-element.</p>
+</body>
+</html> 

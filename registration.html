@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            margin: 0;
+            padding: 20px;
+            height: 100vh;
+            width: 100vw;
+            align-items: center;
+            justify-content: center;
+            display: flex;
+        }
+
+        .Registration-container {
+            margin: 0;
+            background:#8da9c4;
+            width: 60%;
+            padding: 30px;
+            border-radius: 5px;
+            border: 1px solid black;
+        }
+
+        .Registration-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .Registration-header h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 26px;
+        }
+
+        .Registration-header p {
+            color: #2b2929;
+            margin: 0;
+        }
+        .languagecheckbox p {
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .languagecheckbox div {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .languagecheckbox input[type="checkbox"] {
+            margin-right: 5px;
+            width: auto;
+        }
+
+        .languagecheckbox label {
+            display: inline;
+            font-weight: normal;
+            margin: 0;
+            color: #333;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: #333;
+            font-weight: 600;
+        }
+
+       
+        .form-group input[type="text"],
+        .form-group input[type="email"],
+        .form-group input[type="password"],
+        .form-group input[type="tel"] {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 6px;
+            font-size: 14px;
+            background-color: #f9f9f9;
+            box-sizing: border-box;
+            
+        }
+
+        .form-group input[type="text"]:focus,
+        .form-group input[type="email"]:focus,
+        .form-group input[type="password"]:focus,
+        .form-group input[type="tel"]:focus {
+          
+            border-color: #007bff;
+            background-color: white;
+        }
+            .form-group input[type="radio"] {
+            margin-right: 8px;
+            width: auto;
+            accent-color: #007bff;
+        }
+
+        .form-group input[type="checkbox"] {
+            margin-right: 8px;
+            width: auto;
+            accent-color: #007bff;
+        }
+
+        .form-group select {
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 6px;
+            font-size: 14px;
+            background-color: #f9f9f9;
+            box-sizing: border-box;
+        }
+
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 6px;
+            font-size: 14px;
+            background-color: #f9f9f9;
+            height: 80px;
+            resize: vertical;
+            box-sizing: border-box;
+        }
+
+
+        .radio-group .gender-label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .radio-options {
+            display: flex;
+            gap: 20px;
+        }
+
+        .radio-options div {
+            display: flex;
+            align-items: center;
+        }
+
+        .radio-options input[type="radio"] {
+            margin-right: 5px;
+            width: auto;
+        }
+
+        .radio-options label {
+            display: inline;
+            font-weight: normal;
+            margin: 0;
+            color: #333;
+        }
+
+        .select-fields {
+            display: flex;
+            gap: 10px;
+        }
+
+        .select-fields select {
+            flex: 1;
+        }
+        .button-group{
+            padding-left: 30%;
+            padding-top: 2%;
+        }
+        .btn-group{
+            width: 30%;
+            height: 39px;
+            border-radius: 10%;
+            background-color:#DBDBDB;
+            color:black;
+        }
+         .btn-reset{
+            width: 30%;
+            height: 39px;
+            border-radius: 10%;
+            background-color: #DBDBDB;
+            color:black;
+        }
+
+    
+
+      
+    </style>
+</head>
+<body>
+    <div class="Registration-container">
+        <div class="Registration-header">
+            <h1>Registration Page</h1>
+            <p>Enter your details</p>
+        </div>
+        <form method="post">
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name">
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email">
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Enter your password">
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+            </div>
+            <div class="form-group">
+                <div class="radio-group">
+                    <label class="gender-label">Gender</label>
+                    <div class="radio-options">
+                        <div>
+                            <input type="radio" id="male" value="male" name="gender">
+                            <label for="male">Male</label>
+                        </div>
+                        <div>
+                            <input type="radio" id="female" value="female" name="gender">
+                            <label for="female">Female</label>
+                        </div>
+                        <div>
+                            <input type="radio" id="other" value="other" name="gender">
+                            <label for="other">Other</label>
+                        </div>  
+                    </div>
+                </div>
+            </div>
+            <div class="form-group">   
+                <label>Date of Birth</label>
+                <div class="select-fields">
+                    <select name="day">
+                        <option value="">Day</option>
+                        <script>
+                            for(let i=1; i<=31; i++) {
+                                document.write(<option value="${i}">${i}</option>);
+                            }
+                        </script>
+                    </select>
+                    <select name="month">
+                        <option value="">Month</option>
+                        <option value="jan">January</option>
+                        <option value="feb">February</option>
+                        <option value="mar">March</option>
+                        <option value="apr">April</option>
+                        <option value="may">May</option>
+                        <option value="jun">June</option>
+                        <option value="jul">July</option>
+                        <option value="aug">August</option>
+                        <option value="sep">September</option>
+                        <option value="oct">October</option>
+                        <option value="nov">November</option>
+                        <option value="dec">December</option>
+                    </select>
+                    <select name="year">
+                        <option value="">Year</option>
+                        <script>
+                            const currentYear = new Date().getFullYear();
+                            for(let i=currentYear;i>=1900;i--)
+                            document.write(<option value="${i}">${i}</option>)
+                        </script>
+                    </select>
+                </div>
+            </div>
+            <div class="form-group">
+                <div class="languagecheckbox">
+                    <p>Languages Known</p>
+                    <div>
+                        <input type="checkbox" id="telugu" name="languages" value="telugu">
+                        <label for="telugu">Telugu</label>
+                        <input type="checkbox" id="hindi" name="languages" value="hindi">
+                        <label for="hindi">Hindi</label>
+                        <input type="checkbox" id="english" name="languages" value="english">
+                        <label for="english">English</label>
+                    </div>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="address">Address</label>
+                <textarea id="address" name="address" placeholder="Your address"></textarea>
+            </div>
+            <div class="button-group">
+                <button class="btn btn-group" type="submit">Submit</button>
+                <button class="btn btn-reset" type="reset">Reset</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
